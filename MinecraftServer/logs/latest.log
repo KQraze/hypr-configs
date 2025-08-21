@@ -1,0 +1,36 @@
+[18:19:04] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[18:19:05] [ServerMain/INFO]: Loaded 1461 recipes
+[18:19:05] [ServerMain/INFO]: Loaded 1574 advancements
+[18:19:05] [Server thread/INFO]: Starting minecraft server version 25w33a
+[18:19:05] [Server thread/INFO]: Loading properties
+[18:19:05] [Server thread/INFO]: Default game type: SURVIVAL
+[18:19:05] [Server thread/INFO]: Generating keypair
+[18:19:05] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:19:05] [Server thread/INFO]: Using epoll channel type
+[18:19:05] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:19:05] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:19:05] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:19:05] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:19:05] [Server thread/INFO]: Preparing level "world"
+[18:19:05] [Server thread/INFO]: Loading 0 persistent chunks...
+[18:19:05] [Server thread/INFO]: Time elapsed: 16 ms
+[18:19:05] [Server thread/INFO]: Done (0.161s)! For help, type "help"
+[18:19:55] [Server thread/INFO]: Pasha228[/176.210.150.52:53538] logged in with entity id 69 at (223.80587879452898, 72.0, 235.10200709613105)
+[18:19:55] [Server thread/INFO]: Pasha228 joined the game
+[18:19:59] [Server thread/INFO]: Pasha228 lost connection: Disconnected
+[18:19:59] [Server thread/INFO]: Pasha228 left the game
+[18:20:22] [Server console handler/ERROR]: Exception handling console input
+java.io.IOException: Ошибка ввода/вывода
+	at java.base/java.io.FileInputStream.readBytes(Native Method) ~[?:?]
+	at java.base/java.io.FileInputStream.read(Unknown Source) ~[?:?]
+	at java.base/java.lang.System$In.read(Unknown Source) ~[?:?]
+	at java.base/java.io.BufferedInputStream.read1(Unknown Source) ~[?:?]
+	at java.base/java.io.BufferedInputStream.read(Unknown Source) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.readBytes(Unknown Source) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.implRead(Unknown Source) ~[?:?]
+	at java.base/sun.nio.cs.StreamDecoder.read(Unknown Source) ~[?:?]
+	at java.base/java.io.InputStreamReader.read(Unknown Source) ~[?:?]
+	at java.base/java.io.BufferedReader.fill(Unknown Source) ~[?:?]
+	at java.base/java.io.BufferedReader.readLine(Unknown Source) ~[?:?]
+	at java.base/java.io.BufferedReader.readLine(Unknown Source) ~[?:?]
+	at arr$1.run(SourceFile:101) [server-25w33a.jar:?]
